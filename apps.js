@@ -148,6 +148,20 @@ window.APPS = [
     site: "https://tttu732.github.io/devbuddyconnect/",
     featured: false,
   },
+  {
+    id: "dennin",
+    name: "電卓忍者",
+    catch: "迫る数字を、電卓で斬れ。",
+    description: "横長の液晶とキーをそのまま使う、墨で描いた和風アクション。数字を入れて「＝」を押せば、白忍者レイナの一閃が数字ごと電卓を斬り裂く。",
+    genre: "",
+    status: "dev",
+    releaseDate: "",
+    icon: "https://tttu732.github.io/swipaholic-games/dennin.png",
+    emoji: "🐱‍👤",
+    color: ["#C8202F", "#EEE8DA"],
+    site: "https://tttu732.github.io/dennin/",
+    featured: false,
+  },
 ];
 
 /* ---------------------------------------------------------
