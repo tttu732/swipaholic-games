@@ -118,7 +118,7 @@ window.APPS = [
     emoji: "🍃",
     color: ["#FF1A8C", "#B8A3B6"],
     site: "https://tttu732.github.io/kusage/",
-    featured: true,
+    featured: false,
   },
 　{
     id: "nyajira",
@@ -146,7 +146,7 @@ window.APPS = [
     emoji: "💻",
     color: ["#2EB8FD", "#FC3D99"],
     site: "https://tttu732.github.io/devbuddyconnect/",
-    featured: false,
+    featured: true,
   },
   {
     id: "dennin",
