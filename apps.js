@@ -140,7 +140,7 @@ window.APPS = [
     catch: "個人開発者を、ひとりにしない。",
     description: "バーコードで生まれる、あなただけの相棒。集中タイムも休憩も、歩数も睡眠も、ぜんぶ見て応援してくれる。やる気と健康を、相棒と一緒にこつこつ積み上げよう。",
     genre: "",
-    status: "prereg",
+    status: "released",
     releaseDate: "2026-12-04",
     icon: "https://tttu732.github.io/swipaholic-games/dbc.png",
     emoji: "💻",
