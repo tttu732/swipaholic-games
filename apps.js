@@ -146,7 +146,7 @@ window.APPS = [
     emoji: "💻",
     color: ["#2EB8FD", "#FC3D99"],
     site: "https://tttu732.github.io/devbuddyconnect/",
-    featured: true,
+    featured: false,
   },
   {
     id: "dennin",
@@ -168,13 +168,13 @@ window.APPS = [
     catch: "父が遺した剣と盾、弓と魔法。ふたりで、子うさを守りぬく。",
     description: "ボタンは「攻撃」「防御」「交代」の3つだけ。敵が攻撃してくる瞬間を見切って受け、すきを突いて攻める。",
     genre: "",
-    status: "dev",
+    status: "prereg",
     releaseDate: "",
     icon: "https://tttu732.github.io/swipaholic-games/usadrasil.png",
     emoji: "🌳",
     color: ["#2a93a6", "#4b4aa0"],
     site: "https://tttu732.github.io/usadrasil/",
-    featured: false,
+    featured: true,
   },
 ];
 
