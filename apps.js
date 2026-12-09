@@ -176,6 +176,20 @@ window.APPS = [
     site: "https://tttu732.github.io/usadrasil/",
     featured: true,
   },
+  {
+    id: "eterna-divide",
+    name: "ETERNA DIVIDE. 不死の壁",
+    catch: "壁の向こうに、永遠があるという。",
+    description: "画面の右側をなぞって照準、触れている間は撃ち続ける。左手のスティックで横へかわし、前へ詰める。隊列を組んで迫る編隊を、遮蔽壁を盾に撃ち崩せ。",
+    genre: "",
+    status: "dev",
+    releaseDate: "",
+    icon: "https://tttu732.github.io/swipaholic-games/eterna-divide.png",
+    emoji: "🔟",
+    color: ["#CBCBD3", "##FF7A1A"],
+    site: "https://tttu732.github.io/eterna-divide/",
+    featured: false,
+  },
 ];
 
 /* ---------------------------------------------------------
