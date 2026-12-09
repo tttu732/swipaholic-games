@@ -186,7 +186,7 @@ window.APPS = [
     releaseDate: "",
     icon: "https://tttu732.github.io/swipaholic-games/eterna-divide.png",
     emoji: "🔟",
-    color: ["#CBCBD3", "##FF7A1A"],
+    color: ["#CBCBD3", "#FF7A1A"],
     site: "https://tttu732.github.io/eterna-divide/",
     featured: false,
   },
