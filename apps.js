@@ -168,7 +168,7 @@ window.APPS = [
     catch: "父が遺した剣と盾、弓と魔法。ふたりで、子うさを守りぬく。",
     description: "ボタンは「攻撃」「防御」「交代」の3つだけ。敵が攻撃してくる瞬間を見切って受け、すきを突いて攻める。",
     genre: "",
-    status: "prereg",
+    status: "released",
     releaseDate: "",
     icon: "https://tttu732.github.io/swipaholic-games/usadrasil.png",
     emoji: "🌳",
