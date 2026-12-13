@@ -190,6 +190,20 @@ window.APPS = [
     site: "https://tttu732.github.io/eterna-divide/",
     featured: false,
   },
+  {
+    id: "takeshi-timeleap",
+    name: "タケシ タイムリープ",
+    catch: "なぐって、拾って、発明して、現代へ。",
+    description: "工学博士のタケシは、生成AIの力をかりて、ついにタイムリープ装置を完成させた。ところが実験動物での試験中、装置のまんなかにいたのは——タケシ自身だった。",
+    genre: "",
+    status: "dev",
+    releaseDate: "",
+    icon: "https://tttu732.github.io/swipaholic-games/takeshi-timeleap.png",
+    emoji: "🐹",
+    color: ["#6cb8cf", "#fbf0e2"],
+    site: "https://tttu732.github.io/takeshi-timeleap/",
+    featured: false,
+  },
 ];
 
 /* ---------------------------------------------------------
