@@ -227,7 +227,7 @@ window.APPS = [
     status: "dev",
     releaseDate: "",
     icon: "https://tttu732.github.io/swipaholic-games/kurokishi.png",
-    emoji: "🐹",
+    emoji: "♞",
     color: ["#3A3F46", "#9E1F24"],
     site: "https://tttu732.github.io/kurokishi/",
     featured: false,
